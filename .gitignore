@@ -1,0 +1,9 @@
+/sessions/
+/pic/
+/backup/
+/assets/illustrations/*.png
+*.log
+/add-to-cart
+*.rar
+.env
+.env.*
